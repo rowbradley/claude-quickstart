@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "project": "Project Name",
+    "created": "YYYY-MM-DD",
+    "description": "Feature backlog with verification criteria. The 'passes' field is the source of truth."
+  },
+  "features": [
+    {
+      "id": "F-01",
+      "name": "Example Feature",
+      "description": "What this feature does and why it matters",
+      "verification": [
+        "First thing that proves it works",
+        "Second verification step",
+        "Edge case that should be handled"
+      ],
+      "passes": false,
+      "notes": "Any implementation notes or context"
+    }
+  ]
+}
